@@ -21,6 +21,8 @@ namespace WpfApp2
         {
             InitializeComponent();
             LoadUsers();
+            authTextBlock.Text = AppState.CurrentUser!.FullName;
+
         }
 
         private void userTable_SelectionChanged(object sender, SelectionChangedEventArgs e)
