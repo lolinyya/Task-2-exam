@@ -19,6 +19,10 @@
    "T4TemplatePath": null,
    "Tables": [
       {
+         "Name": "roles",
+         "ObjectType": 0
+      },
+      {
          "Name": "users",
          "ObjectType": 0
       }

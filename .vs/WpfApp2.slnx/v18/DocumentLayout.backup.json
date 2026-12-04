@@ -1,45 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\",
+  "WorkspaceRootPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\authwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\authwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\authwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\authwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\authwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\authwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\models\\excelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\models\\excelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\excelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2\\wpfapp2\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\authwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\authwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|c:\\users\\nevadatan\\source\\repos\\wpfapp2 (2)\\wpfapp2\\wpfapp2\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\efpt.config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -59,126 +63,144 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AuthWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AuthWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp2\\AuthWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AuthWindow.xaml.cs*",
-              "RelativeToolTip": "WpfApp2\\AuthWindow.xaml.cs*",
-              "ViewState": "AgIAACUAAAAAAAAAAAAiwDUAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-27T16:43:16.538Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\MainWindow.xaml",
               "RelativeDocumentMoniker": "WpfApp2\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\MainWindow.xaml",
-              "RelativeToolTip": "WpfApp2\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\MainWindow.xaml*",
+              "RelativeToolTip": "WpfApp2\\MainWindow.xaml*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-09-19T15:08:30.322Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AuthWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AuthWindow.xaml",
-              "RelativeDocumentMoniker": "WpfApp2\\AuthWindow.xaml",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AuthWindow.xaml",
-              "RelativeToolTip": "WpfApp2\\AuthWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-09-27T16:41:54.953Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\App.xaml",
-              "RelativeDocumentMoniker": "WpfApp2\\App.xaml",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\App.xaml",
-              "RelativeToolTip": "WpfApp2\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-09-19T16:04:15.273Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\Models\\User.cs",
-              "RelativeDocumentMoniker": "WpfApp2\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\Models\\User.cs",
-              "RelativeToolTip": "WpfApp2\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-19T15:59:35.22Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp2\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\MainWindow.xaml.cs",
-              "RelativeToolTip": "WpfApp2\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAMwBoAAAAAAAAAAAAAAA==",
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AppState.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\AppState.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AppState.cs",
+              "RelativeToolTip": "WpfApp2\\AppState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-19T15:08:27.442Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-27T16:48:45.721Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "WpfApp2\\AssemblyInfo.cs",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AssemblyInfo.cs",
-              "RelativeToolTip": "WpfApp2\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAwFMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-27T17:10:43.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-19T15:08:27.442Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "excelContext.cs",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\Models\\excelContext.cs",
-              "RelativeDocumentMoniker": "WpfApp2\\Models\\excelContext.cs",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\Models\\excelContext.cs",
-              "RelativeToolTip": "WpfApp2\\Models\\excelContext.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAWwBcAAAAJAAAAAAAAAA==",
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\App.xaml",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\App.xaml",
+              "RelativeToolTip": "WpfApp2\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-09-19T16:04:15.273Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\Models\\Role.cs",
+              "RelativeToolTip": "WpfApp2\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-19T15:50:34.562Z"
+              "WhenOpened": "2026-11-29T18:07:45.306Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\Models\\User.cs",
+              "RelativeToolTip": "WpfApp2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:07:47.74Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AuthWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\AuthWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AuthWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\AuthWindow.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAA5wD8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-27T16:43:16.538Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "excelContext.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\Models\\excelContext.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Models\\excelContext.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\Models\\excelContext.cs",
+              "RelativeToolTip": "WpfApp2\\Models\\excelContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA5wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T15:50:34.562Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "AppState.cs",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AppState.cs",
-              "RelativeDocumentMoniker": "WpfApp2\\AppState.cs",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\AppState.cs",
-              "RelativeToolTip": "WpfApp2\\AppState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-27T16:48:45.721Z"
+              "Title": "AuthWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AuthWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\AuthWindow.xaml",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AuthWindow.xaml",
+              "RelativeToolTip": "WpfApp2\\AuthWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-09-27T16:41:54.953Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\AssemblyInfo.cs",
+              "RelativeToolTip": "WpfApp2\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-27T17:10:43.176Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "efpt.config.json",
-              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\efpt.config.json",
+              "DocumentMoniker": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\efpt.config.json",
               "RelativeDocumentMoniker": "WpfApp2\\efpt.config.json",
-              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\efpt.config.json",
+              "ToolTip": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\efpt.config.json",
               "RelativeToolTip": "WpfApp2\\efpt.config.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-09-27T16:47:30.372Z"
+              "WhenOpened": "2026-09-27T16:47:30.372Z",
+              "OwnerCaption": "%2"
             }
           ]
         }

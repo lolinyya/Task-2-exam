@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "odmbE5M38bA=",
+  "dgSpecHash": "YjV63SdsxeU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
+  "projectFilePath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\NevadaTan\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\NevadaTan\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\7.0.0\\microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",

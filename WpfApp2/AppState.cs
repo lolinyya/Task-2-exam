@@ -9,7 +9,8 @@ namespace WpfApp2
 {
     public static class AppState
     {
-        public static WpfApp2.Models.User? CurrentUser { get; set; }
+        public static User? CurrentUser { get; set; }
+
     }
 
 }

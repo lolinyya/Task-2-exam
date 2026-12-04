@@ -34,18 +34,20 @@ namespace WpfApp2
 
         private void authButton_Click(object sender, RoutedEventArgs e)
         {
-            string login = loginTextBox.Text.Trim();
-            string password = passwordTextBox.Text.Trim();
+            string login = loginTextBox.Text.Trim(); // Получаем данные из 1 бокса и обязательно с помощью Trim убираем пробелы по бокам
+            string password = passwordTextBox.Text.Trim(); // Получаем данные из 2 бокса и обязательно с помощью Trim убираем пробелы по бокам
+
 
             byte[] bytes = SHA256.HashData(Encoding.UTF8.GetBytes(password));
-            string hash = Convert.ToHexString(bytes).ToLower();
+            string hash = Convert.ToHexString(bytes).ToLower(); // Эти 2 строчки нужны для того чтобы хэшировать пароль который ввел  пользов.
 
             var db = new excelContext();
-            var user = db.Users.FirstOrDefault(x => x.Login == login);
+            var user = db.Users.FirstOrDefault(x => x.Login == login); // Ищем пользователя в бд
+
             if (user == null)
             {
 
-                MessageBox.Show("Неверный логин");
+                MessageBox.Show("Неверный логин"); // Если не нашли пользователя в бд выводим сообщение и выходим из обработки
                 return;
             }
 
@@ -55,12 +57,12 @@ namespace WpfApp2
                 return;
             }
 
-            AppState.CurrentUser = user;
-
+            AppState.CurrentUser = user; // Сохраняем нашего пользователя в State
 
             var mainWindow = new MainWindow();
             mainWindow.Show();
             Close();
+
         }
     }
     internal class AppStateInternal

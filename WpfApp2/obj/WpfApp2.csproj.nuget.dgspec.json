@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\WpfApp2.csproj": {}
+    "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj": {}
   },
   "projects": {
-    "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\WpfApp2.csproj": {
+    "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
+        "projectUniqueName": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
         "projectName": "WpfApp2",
-        "projectPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
+        "projectPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
         "packagesPath": "C:\\Users\\NevadaTan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2\\WpfApp2\\obj\\",
+        "outputPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -45,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.200"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net8.0-windows": {
@@ -90,7 +90,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

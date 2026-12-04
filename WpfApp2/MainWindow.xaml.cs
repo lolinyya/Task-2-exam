@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using Microsoft.EntityFrameworkCore;
+using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -20,21 +21,19 @@ namespace WpfApp2
         public MainWindow()
         {
             InitializeComponent();
+            LoadRoles();
             LoadUsers();
             authTextBlock.Text = AppState.CurrentUser!.FullName;
 
         }
 
-        private void userTable_SelectionChanged(object sender, SelectionChangedEventArgs e)
-        {
-
-        }
+      
         private void LoadUsers()
         {
             try
             {
                 var db = new excelContext();
-                var users = db.Users.ToList(); 
+                var users = db.Users.Include(x=> x.Role).ToList(); 
 
                 userTable.ItemsSource = users; 
             }
@@ -57,6 +56,40 @@ namespace WpfApp2
              .ToList();
 
             userTable.ItemsSource = users; 
+
+        }
+        private void LoadRoles()
+        {
+            try
+            {
+                var db = new excelContext();
+                var roles = db.Roles.OrderBy(x => x.Name).ToList();
+
+                roleComboBox.ItemsSource = roles;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+
+        private void userTable_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+
+        }
+
+        private void roleComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            int roleId = (int)roleComboBox.SelectedValue; // получаем значение из comboBox
+
+            var db = new excelContext();
+            var users = db.Users
+                    .Include(x => x.Role)
+                    .Where(x => x.RoleId == roleId) // фильтруем по RoleId
+                    .ToList();
+
+            userTable.ItemsSource = users;
 
         }
     }
