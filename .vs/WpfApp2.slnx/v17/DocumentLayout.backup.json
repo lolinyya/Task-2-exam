@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\41\\Task-2-exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\roles.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\roles.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\addeditroles.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\addeditroles.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\window1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\window1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\roles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\roles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\authwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\authwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\authwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\authwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\addeditroles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\addeditroles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\models\\excelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\excelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|d:\\41\\task-2-exam\\wpfapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A5BE75B-F2D1-534A-3AEE-35992022E4D5}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddEditRoles.xaml.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\AddEditRoles.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\AddEditRoles.xaml.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\AddEditRoles.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\AddEditRoles.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T07:22:17.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Roles.xaml.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Roles.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Roles.xaml.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Roles.xaml.cs*",
+              "RelativeToolTip": "WpfApp2\\Roles.xaml.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvzkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T07:14:33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Roles.xaml",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Roles.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\Roles.xaml",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Roles.xaml*",
+              "RelativeToolTip": "WpfApp2\\Roles.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T07:13:25.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAiwIoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:44:01.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Window1.xaml.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Window1.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Window1.xaml.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Window1.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\Window1.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:48:29.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthWindow.xaml.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\AuthWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\AuthWindow.xaml.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\AuthWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp2\\AuthWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:38:02.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthWindow.xaml",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\AuthWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\AuthWindow.xaml",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\AuthWindow.xaml",
+              "RelativeToolTip": "WpfApp2\\AuthWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T06:17:15.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Window1.xaml",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Window1.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\Window1.xaml",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Window1.xaml",
+              "RelativeToolTip": "WpfApp2\\Window1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T05:36:32.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\MainWindow.xaml",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T05:52:50.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Models\\Role.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Models\\Role.cs",
+              "RelativeToolTip": "WpfApp2\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:41:58.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddEditRoles.xaml",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\AddEditRoles.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\AddEditRoles.xaml",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\AddEditRoles.xaml",
+              "RelativeToolTip": "WpfApp2\\AddEditRoles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-05T07:19:49.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Models\\User.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Models\\User.cs",
+              "RelativeToolTip": "WpfApp2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:41:59.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "excelContext.cs",
+              "DocumentMoniker": "D:\\41\\Task-2-exam\\WpfApp2\\Models\\excelContext.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\Models\\excelContext.cs",
+              "ToolTip": "D:\\41\\Task-2-exam\\WpfApp2\\Models\\excelContext.cs",
+              "RelativeToolTip": "WpfApp2\\Models\\excelContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T06:07:07.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

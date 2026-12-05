@@ -27,15 +27,15 @@ namespace WpfApp2
 
         }
 
-      
+
         private void LoadUsers()
         {
             try
             {
                 var db = new excelContext();
-                var users = db.Users.Include(x=> x.Role).ToList(); 
+                var users = db.Users.Include(x => x.Role).ToList();
 
-                userTable.ItemsSource = users; 
+                userTable.ItemsSource = users;
             }
             catch (Exception ex)
             {
@@ -45,17 +45,17 @@ namespace WpfApp2
 
         private void searchButton_Click(object sender, RoutedEventArgs e)
         {
-            var db = new excelContext(); 
+            var db = new excelContext();
 
-            var FullName = searchBox.Text; 
+            var FullName = searchBox.Text;
 
             var users = string.IsNullOrWhiteSpace(FullName)
          ? db.Users.ToList()
          : db.Users
-             .Where(x => x.FullName.Contains(FullName)) 
+             .Where(x => x.FullName.Contains(FullName))
              .ToList();
 
-            userTable.ItemsSource = users; 
+            userTable.ItemsSource = users;
 
         }
         private void LoadRoles()
@@ -91,6 +91,64 @@ namespace WpfApp2
 
             userTable.ItemsSource = users;
 
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            var window = new Window1();
+            window.ShowDialog();
+            LoadUsers();
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            var selectedUser = userTable.SelectedItem as User;
+
+            if (selectedUser == null)
+            {
+                MessageBox.Show("Выберите пользоватея!");
+                return;
+            }
+            var db = new excelContext();
+
+            var result = MessageBox.Show(
+            "Вы действительно хотите удалить запись?",
+            "Подтверждение удаления",
+             MessageBoxButton.YesNo,
+            MessageBoxImage.Question);
+
+            if (result == MessageBoxResult.Yes)
+            {
+                db.Users.Remove(selectedUser);
+                db.SaveChanges();
+                LoadUsers();
+                MessageBox.Show("Удалено!");
+            }
+        }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            var selectedUser = userTable.SelectedItem as User;
+
+            if (selectedUser == null)
+            {
+                MessageBox.Show("Выберите пользователя");
+                return;
+            }
+
+            var window = new Window1(selectedUser);
+
+            window.ShowDialog();
+
+            LoadUsers();
+
+        }
+
+        private void Button_Click_3(object sender, RoutedEventArgs e)
+        {
+            var window = new Roles();
+            window.ShowDialog();
+            LoadRoles();
         }
     }
 }

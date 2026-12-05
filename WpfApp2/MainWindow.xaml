@@ -20,6 +20,11 @@
         <TextBox x:Name="searchBox" HorizontalAlignment="Left" Margin="10,19,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
         <TextBlock x:Name="authTextBlock" HorizontalAlignment="Left" Margin="696,10,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top"/>
         <ComboBox x:Name="roleComboBox" HorizontalAlignment="Left" Margin="222,18,0,0" VerticalAlignment="Top" Width="120" SelectedValuePath="Id" DisplayMemberPath="Name" SelectionChanged="roleComboBox_SelectionChanged" />
+        <Button Content="Добавить" HorizontalAlignment="Left" Margin="73,354,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <Button Content="Удалить" HorizontalAlignment="Left" Margin="164,354,0,0" VerticalAlignment="Top" Click="Button_Click_1"/>
+        <Button x:Name="saveButton" Content="Редактирование" HorizontalAlignment="Left" Margin="262,354,0,0" VerticalAlignment="Top" Click="Button_Click_2"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="909,300,0,0" VerticalAlignment="Top" Width="0"/>
+        <Button x:Name="RoleTable" Content="Роли" HorizontalAlignment="Left" Margin="435,354,0,0" VerticalAlignment="Top" Click="Button_Click_3"/>
 
     </Grid>
 </Window>

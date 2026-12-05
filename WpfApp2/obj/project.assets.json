@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
-    "net8.0-windows": {
+    "net8.0-windows7.0": {
       "Humanizer.Core/2.14.1": {
         "type": "package",
         "compile": {
@@ -2928,7 +2928,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net8.0-windows": [
+    "net8.0-windows7.0": [
       "Microsoft.EntityFrameworkCore >= 9.0.20",
       "Microsoft.EntityFrameworkCore.Design >= 9.0.20",
       "Microsoft.EntityFrameworkCore.InMemory >= 9.0.20",
@@ -2936,23 +2936,26 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\NevadaTan\\.nuget\\packages\\": {},
+    "C:\\Users\\user_p4\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\DevExpress 21.2\\Components\\Offline Packages": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
+      "projectUniqueName": "D:\\41\\Task-2-exam\\WpfApp2\\WpfApp2.csproj",
       "projectName": "WpfApp2",
-      "projectPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\WpfApp2.csproj",
-      "packagesPath": "C:\\Users\\NevadaTan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\NevadaTan\\source\\repos\\WpfApp2 (2)\\WpfApp2\\WpfApp2\\obj\\",
+      "projectPath": "D:\\41\\Task-2-exam\\WpfApp2\\WpfApp2.csproj",
+      "packagesPath": "C:\\Users\\user_p4\\.nuget\\packages\\",
+      "outputPath": "D:\\41\\Task-2-exam\\WpfApp2\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
+        "C:\\Program Files (x86)\\DevExpress 21.2\\Components\\Offline Packages",
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\NevadaTan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\user_p4\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 21.2.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2960,12 +2963,13 @@
         "net8.0-windows"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\DevExpress 21.2\\Components\\System\\Components\\Packages": {},
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0-windows": {
-          "framework": "net8.0-windows7.0",
+        "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "projectReferences": {}
         }
@@ -2980,11 +2984,10 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
-      "net8.0-windows": {
-        "framework": "net8.0-windows7.0",
+      "net8.0-windows7.0": {
         "targetAlias": "net8.0-windows",
         "dependencies": {
           "Microsoft.EntityFrameworkCore": {
@@ -3025,7 +3028,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
